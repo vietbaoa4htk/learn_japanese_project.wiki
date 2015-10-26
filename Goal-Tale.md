@@ -2,6 +2,6 @@
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |GOAL_ID|goal id|int|Not null||PK|
 |ユーザーID|user id|int|Not null|||
-|漢字数|number of word|int|Not null|||
+|数|number of lesson|int|Not null|||
 |締切|deadline|datetime|Not null|||
 |||||||
